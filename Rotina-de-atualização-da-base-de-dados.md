@@ -1,3 +1,12 @@
-1) Baixar no opendatasus (https://opendatasus.saude.gov.br/dataset/covid-19-vacinacao/resource/ef3bd0b8-b605-474b-9ae5-c97390c197a8)  o dataset do Brasil inteiro na pasta raiz dos arquivos baixados do github
-2) renomear o dataset para base.csv
-3) Rodar o arquivo processamento.py
+Para atualizar os arquivos de visualização:
+
+1. Baixar o arquivo csv no `openDataSus`:
+
+> https://opendatasus.saude.gov.br/dataset/covid-19-vacinacao (Dados e recursos -> Registros de Vacinação COVID19)
+
+2. Mover o arquivo baixado para a pasta raiz do repositório e renomear para `base.csv`.
+
+3. Rodar o script:
+
+> $ python processamento.py
+
